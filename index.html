@@ -1,0 +1,676 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>스위스 · 북부 이탈리아 여름휴가 · 2027.07.17–07.31</title>
+<style>
+  :root {
+    --bg:#F5F6F8; --surface:#FFFFFF; --chip:#E7EAEE; --hover:rgba(15,23,42,0.06);
+    --text:#1B1F27; --text-soft:#475467; --muted:#667085; --faint:#A0A8B5; --on-accent:#FFFFFF;
+    --accent:#3B5BDB; --accent-soft:#E0E7FF; --accent-faint:#F1F4FF;
+    --good:#067647; --good-soft:#D3F8DF;
+    --warn:#B54708; --warn-strong:#E8590C; --warn-soft:#FEEFC6;
+    --bad:#B42318; --bad-soft:#FEE4E2;
+    --line:rgba(15,23,42,0.07); --line-strong:rgba(15,23,42,0.14);
+    --s-1:4px; --s-1h:6px; --s-2:8px; --s-3:12px; --s-4:16px; --s-5:20px; --s-6:24px; --s-8:32px; --s-10:40px; --s-12:48px; --s-16:64px;
+    --r-sm:4px; --r-md:8px; --r-lg:12px; --r-full:9999px;
+    --font:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;
+    --fs-xs:12px; --fs-sm:14px; --fs-md:16px; --fs-lg:18px; --fs-xl:20px; --fs-2xl:24px; --fs-3xl:32px;
+    --lh-tight:1.3; --lh-snug:1.4; --lh-normal:1.5; --lh-loose:1.7;
+    --ls-normal:-0.02em; --ls-tight:-0.03em;
+  }
+
+  /* ===== reset / base ===== */
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: var(--font);
+    font-size: var(--fs-sm);
+    line-height: var(--lh-normal);
+    letter-spacing: var(--ls-normal);
+    color: var(--text);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+    word-break: keep-all;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .ty-title1 { font-size: var(--fs-3xl); line-height: var(--lh-normal); letter-spacing: var(--ls-tight); font-weight: 700; }
+  .ty-title3 { font-size: var(--fs-xl); line-height: var(--lh-snug); font-weight: 700; }
+  .ty-title4 { font-size: var(--fs-lg); line-height: var(--lh-tight); font-weight: 700; }
+  .ty-body2  { font-size: var(--fs-sm); line-height: var(--lh-normal); }
+  .ty-body3  { font-size: var(--fs-xs); line-height: var(--lh-snug); }
+  .fg-secondary { color: var(--muted); }
+  .fg-tertiary { color: var(--faint); }
+  .num { font-variant-numeric: tabular-nums; }
+
+  /* ===== 레이아웃: 좌측 목차 + 본문 ===== */
+  .layout { display: grid; grid-template-columns: 264px 1fr; min-height: 100vh; }
+  .sidebar {
+    position: sticky; top: 0; height: 100vh; overflow-y: auto;
+    background: var(--surface);
+    border-right: 1px solid var(--line);
+    padding: var(--s-8) var(--s-5);
+  }
+  .sidebar .kicker { font-size: var(--fs-xs); color: var(--faint); letter-spacing: 0.04em; margin-bottom: var(--s-1h); }
+  .sidebar .doc-title { font-size: var(--fs-xl); font-weight: 700; line-height: var(--lh-snug); margin-bottom: var(--s-6); }
+  .toc { display: flex; flex-direction: column; gap: var(--s-1); }
+  .toc a { display: flex; align-items: center; gap: var(--s-2); padding: var(--s-2) var(--s-3); border-radius: var(--r-sm); color: var(--muted); font-size: var(--fs-sm); font-weight: 500; cursor: pointer; }
+  .toc a:hover { background: var(--hover); color: var(--text); text-decoration: none; }
+  .toc a.active { background: var(--accent-faint); color: var(--accent); }
+  .toc a .n { font-size: var(--fs-xs); color: var(--faint); min-width: 16px; font-variant-numeric: tabular-nums; }
+  .toc a.active .n { color: var(--accent); }
+  .side-meta { margin-top: var(--s-6); padding-top: var(--s-4); border-top: 1px solid var(--line); font-size: var(--fs-xs); color: var(--faint); }
+
+  main { min-width: 0; }
+  .main-inner { max-width: 860px; padding: var(--s-10) var(--s-12) var(--s-16); }
+
+  .doc-head { margin-bottom: var(--s-8); padding-bottom: var(--s-6); border-bottom: 1px solid var(--line); }
+  .doc-head h1 { margin: 0; }
+  .lede { font-size: var(--fs-md); line-height: var(--lh-loose); color: var(--muted); margin: var(--s-2) 0 0; }
+  .meta-row { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-top: var(--s-4); }
+  .meta-pill { font-size: var(--fs-xs); color: var(--muted); background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-full); padding: var(--s-1) var(--s-3); }
+  .meta-pill.accent { background: var(--accent-soft); border-color: transparent; color: var(--accent); font-weight: 700; }
+
+  .panel { display: none; }
+  .panel.active { display: block; }
+  .panel > h2 { margin: 0 0 var(--s-4); }
+  .panel h3 { font-size: var(--fs-lg); font-weight: 700; margin: var(--s-8) 0 var(--s-3); }
+  .panel > h2 + h3 { margin-top: var(--s-6); }
+
+  /* ===== 컴포넌트 ===== */
+  .ui-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); padding: var(--s-6); }
+  .ui-card + .ui-card { margin-top: var(--s-3); }
+  .grid-2 .ui-card, .grid-3 .ui-card { margin-top: 0; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-3); }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s-3); }
+
+  .ui-badge { display: inline-flex; align-items: center; height: 20px; padding: 0 var(--s-1h); border-radius: var(--r-sm); font-size: var(--fs-xs); font-weight: 500; white-space: nowrap; }
+  .ui-badge.neutral { background: var(--chip); color: var(--text-soft); }
+  .ui-badge.info { background: var(--accent-soft); color: var(--accent); }
+  .ui-badge.done { background: var(--good-soft); color: var(--good); }
+  .ui-badge.alert { background: var(--bad-soft); color: var(--bad); }
+  .ui-badge.todo { background: var(--warn-soft); color: var(--warn); }
+
+  .ui-msg { display: flex; gap: var(--s-2); padding: var(--s-4); border-radius: var(--r-sm); background: var(--chip); margin: var(--s-4) 0; }
+  .ui-msg.warning { background: var(--warn-soft); }
+  .ui-msg .ic { flex: 0 0 18px; width: 18px; height: 18px; border-radius: var(--r-full); display: inline-flex; align-items: center; justify-content: center; font-size: var(--fs-xs); font-weight: 700; color: var(--on-accent); background: var(--muted); margin-top: 2px; }
+  .ui-msg.warning .ic { background: var(--warn-strong); }
+  .ui-msg .body .t { font-size: var(--fs-sm); font-weight: 700; }
+  .ui-msg .body .c { font-size: var(--fs-sm); color: var(--text-soft); margin-top: var(--s-1); }
+
+  .ui-table { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); overflow-x: auto; -webkit-overflow-scrolling: touch; margin: var(--s-4) 0; }
+  table { width: 100%; min-width: 520px; border-collapse: separate; border-spacing: 0; font-size: var(--fs-sm); }
+  .ui-table th.col-label, .ui-table td.col-label { min-width: 132px; }
+  thead th { height: 44px; text-align: left; padding: 0 var(--s-4); color: var(--muted); font-size: var(--fs-xs); font-weight: 500; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  tbody td { padding: var(--s-3) var(--s-4); border-bottom: 1px solid var(--line); vertical-align: top; }
+  tbody tr:last-child td { border-bottom: 0; }
+  td.num, th.num { text-align: right; white-space: nowrap; }
+  td.num.left, td.col-label.num { text-align: left; }
+  td.wrap { white-space: normal; }
+
+  /* 요약 수치 */
+  .stat .k { font-size: var(--fs-xs); color: var(--muted); }
+  .stat .v { font-size: var(--fs-xl); font-weight: 700; margin-top: var(--s-1); }
+  .stat .s { font-size: var(--fs-xs); color: var(--muted); margin-top: var(--s-1); }
+
+  /* 날짜 띠 (언제 어디에) */
+  .strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: var(--s-1h); }
+  .strip a { display: block; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); padding: var(--s-3); color: inherit; }
+  .strip a:hover { border-color: var(--accent); text-decoration: none; }
+  .strip .d { font-size: var(--fs-xs); color: var(--muted); font-variant-numeric: tabular-nums; }
+  .strip .p { font-weight: 700; margin-top: var(--s-1); }
+  .strip .x { font-size: var(--fs-xs); color: var(--muted); margin-top: var(--s-1); }
+  .strip a.open .p { color: var(--faint); }
+
+  /* 상태 목록 */
+  .statuslist { display: grid; }
+  .statuslist .row { display: grid; grid-template-columns: 1fr auto; gap: var(--s-3); align-items: start; padding: var(--s-3) 0; border-top: 1px solid var(--line); }
+  .statuslist .row:first-child { border-top: 0; padding-top: 0; }
+  .statuslist .row:last-child { padding-bottom: 0; }
+  .statuslist .label b { font-weight: 700; }
+  .statuslist .label span { display: block; font-size: var(--fs-xs); color: var(--muted); margin-top: var(--s-1); }
+
+  /* 구간 (항공·버스) */
+  .leg { display: grid; grid-template-columns: 1fr auto 1fr; gap: var(--s-3); align-items: center; margin-top: var(--s-3); }
+  .leg .t { font-size: var(--fs-2xl); font-weight: 700; font-variant-numeric: tabular-nums; line-height: var(--lh-tight); }
+  .leg .pl { font-size: var(--fs-xs); color: var(--muted); margin-top: var(--s-1); }
+  .leg .end { text-align: right; }
+  .leg .mid { font-size: var(--fs-xs); color: var(--muted); text-align: center; white-space: nowrap; }
+  .leg .mid::before { content: ""; display: block; width: 56px; height: 1px; background: var(--line-strong); margin: 0 auto var(--s-1); }
+  .card-h { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2); }
+  .card-h .ty-title4 { margin-right: auto; }
+  .card-foot { margin-top: var(--s-3); padding-top: var(--s-3); border-top: 1px solid var(--line); font-size: var(--fs-xs); color: var(--muted); }
+  .ui-card > p { margin: var(--s-1) 0 var(--s-3); }
+  .ui-card > p:last-child { margin-bottom: 0; }
+
+  /* 날짜 칩 */
+  .chips { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-bottom: var(--s-4); }
+  .chip { height: 36px; padding: 0 var(--s-3); border: 1px solid var(--line-strong); border-radius: var(--r-full); background: var(--surface); color: var(--text-soft); font: inherit; font-weight: 500; font-variant-numeric: tabular-nums; cursor: pointer; }
+  .chip:hover { border-color: var(--accent); }
+  .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .days { display: grid; gap: var(--s-3); }
+  .days .ui-card { margin-top: 0; }
+  .days .day[hidden] { display: none; }
+
+  /* 동선 지도 */
+  .route { background: var(--surface); display: grid; grid-template-columns: 3fr 2fr; border: 1px solid var(--line-strong); border-radius: var(--r-lg); overflow: hidden; margin: var(--s-3) 0; }
+  .route-map { min-height: 440px; background: var(--chip); z-index: 0; }
+  .route-list { list-style: none; margin: 0; padding: var(--s-2) var(--s-4); max-height: 440px; overflow-y: auto; border-left: 1px solid var(--line-strong); }
+  .route-list li { display: grid; grid-template-columns: 28px 1fr; gap: var(--s-3); padding: var(--s-3) 0; border-top: 1px solid var(--line); }
+  .route-list li:first-child { border-top: 0; }
+  .route-list button { width: 28px; height: 28px; border-radius: var(--r-full); border: 2px solid var(--accent); background: var(--surface); color: var(--accent); font: inherit; font-weight: 700; font-variant-numeric: tabular-nums; cursor: pointer; padding: 0; }
+  .route-list button:hover, .route-list li.on button { background: var(--accent); color: var(--on-accent); }
+  .route-list .nm { font-weight: 700; }
+  .route-list .tm { color: var(--muted); font-variant-numeric: tabular-nums; margin-left: var(--s-1h); font-weight: 400; }
+  .route-list .ds { font-size: var(--fs-xs); color: var(--muted); margin-top: var(--s-1); }
+  .route-list a { font-size: var(--fs-xs); }
+  .route-foot { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: var(--s-1) var(--s-3); padding: var(--s-3) var(--s-4); border-top: 1px solid var(--line-strong); font-size: var(--fs-xs); color: var(--muted); }
+  .route-foot a { font-weight: 700; }
+  .pin { width: 28px; height: 28px; border-radius: var(--r-full); border: 2px solid var(--accent); background: var(--surface); color: var(--accent); font-weight: 700; font-size: var(--fs-xs); display: flex; align-items: center; justify-content: center; box-shadow: 0 1px 4px rgba(15,23,42,0.3); }
+  .pin.home { background: var(--accent); color: var(--on-accent); }
+  #map-stay, #list-stay { min-height: 0; }
+  #map-stay { min-height: 360px; }
+
+  /* 하루 일정 */
+  .day-h { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2); margin-bottom: var(--s-3); }
+  .day-h .date { font-size: var(--fs-lg); font-weight: 700; font-variant-numeric: tabular-nums; margin-right: auto; }
+  .tl { display: grid; }
+  .tl .row { display: grid; grid-template-columns: 64px 1fr; gap: var(--s-3); padding: var(--s-2) 0; border-top: 1px solid var(--line); }
+  .tl .row:first-child { border-top: 0; }
+  .tl .row:last-child { padding-bottom: 0; }
+  .tl .time { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .tl .what.empty { color: var(--faint); }
+  .tl .what span { display: block; font-size: var(--fs-xs); color: var(--muted); margin-top: var(--s-1); }
+  .ui-card > p.empty, .empty { color: var(--faint); margin: 0; }
+
+  /* 정보 목록 (이름 · 값) */
+  .facts { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: var(--s-2) var(--s-4); }
+  .facts dt { color: var(--muted); }
+  .facts dd { margin: 0; }
+
+  /* 체크리스트 */
+  .checklist { list-style: none; padding: 0; margin: var(--s-2) 0 0; }
+  .checklist li { border-top: 1px solid var(--line); }
+  .checklist li:first-child { border-top: 0; }
+  .checklist label { display: flex; gap: var(--s-2); align-items: flex-start; padding: var(--s-2) 0; cursor: pointer; }
+  .checklist input { margin: 3px 0 0; accent-color: var(--accent); }
+  .checklist input:checked + span { color: var(--faint); text-decoration: line-through; }
+  .checklist small { display: block; font-size: var(--fs-xs); color: var(--muted); }
+
+  .note { font-size: var(--fs-xs); color: var(--muted); margin: var(--s-3) 0 0; }
+
+  /* ===== 반응형 ===== */
+  @media (max-width: 880px) {
+    .layout { display: block; }
+    table { min-width: 0; }
+    .ui-table th.col-label, .ui-table td.col-label { min-width: 88px; }
+    thead th, tbody td { padding-left: var(--s-3); padding-right: var(--s-3); }
+    .sidebar { position: sticky; top: 0; z-index: 2; height: auto; border-right: 0; border-bottom: 1px solid var(--line); padding: var(--s-3) var(--s-4); }
+    .sidebar .kicker, .sidebar .doc-title, .side-meta { display: none; }
+    .toc { flex-direction: row; overflow-x: auto; gap: var(--s-1); }
+    .toc a { white-space: nowrap; }
+    .toc a .n { display: none; }
+    .main-inner { padding: var(--s-6) var(--s-4) var(--s-12); }
+    .ty-title1 { font-size: var(--fs-2xl); }
+    .grid-2, .grid-3 { grid-template-columns: 1fr; }
+    .strip { grid-template-columns: 1fr; }
+    .route { grid-template-columns: 1fr; }
+    .route-map { min-height: 300px; }
+    .route-list { max-height: none; border-left: 0; border-top: 1px solid var(--line-strong); }
+    .strip a { display: grid; grid-template-columns: 72px 1fr; gap: 0 var(--s-3); }
+    .strip .d { grid-row: 1 / span 2; }
+    .strip .p { margin-top: 0; }
+    .leg .t { font-size: var(--fs-xl); }
+    .facts { grid-template-columns: 1fr; gap: 0; }
+    .facts dd { margin-bottom: var(--s-2); }
+  }
+
+  /* ===== 이 페이지에서 더한 것 ===== */
+  .strip { grid-template-columns: repeat(4, 1fr); }
+  .route-map iframe { display: block; width: 100%; height: 100%; min-height: 440px; border: 0; }
+  .route-list button.all { width: auto; padding: 0 var(--s-2); }
+  .route-foot button { border: 0; background: none; padding: 0; font: inherit; font-weight: 700; color: var(--accent); cursor: pointer; }
+  .route-foot button:hover { text-decoration: underline; }
+  .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: var(--s-2); margin: var(--s-3) 0; }
+  .shots figure { margin: 0; }
+  .shots img { display: block; width: 100%; height: 140px; object-fit: cover; border-radius: var(--r-md); }
+  .shots figcaption { font-size: var(--fs-xs); color: var(--muted); margin-top: var(--s-1); }
+  .day .tl { margin-top: var(--s-3); }
+  .chips.sub { margin-top: calc(-1 * var(--s-2)); }
+  .chips .lbl { align-self: center; font-size: var(--fs-xs); color: var(--muted); min-width: 32px; }
+  @media (max-width: 880px) {
+    .strip { grid-template-columns: 1fr; }
+    .route-map iframe { min-height: 300px; }
+  }
+</style>
+</head>
+<body>
+<div class="layout">
+
+  <aside class="sidebar">
+    <div class="kicker">2027.07.17 – 07.31</div>
+    <div class="doc-title">스위스 · 북부 이탈리아</div>
+    <nav class="toc" id="toc">
+      <a data-target="overview" href="#overview" class="active"><span class="n">01</span>개요</a>
+      <a data-target="schedule" href="#schedule"><span class="n">02</span>일정</a>
+      <a data-target="stay" href="#stay"><span class="n">03</span>숙소</a>
+      <a data-target="food" href="#food"><span class="n">04</span>맛집</a>
+      <a data-target="move" href="#move"><span class="n">05</span>교통</a>
+      <a data-target="prep" href="#prep"><span class="n">06</span>예산·준비</a>
+    </nav>
+    <div class="side-meta">고친 날 2026-12-20</div>
+  </aside>
+
+  <main>
+    <div class="main-inner">
+      <header class="doc-head">
+        <h1 class="ty-title1">스위스 · 북부 이탈리아 여름휴가</h1>
+        <p class="lede">2027년 7월 17일(토) – 31일(토). 첫 주는 둘이, 둘째 주는 혼자 다닙니다.</p>
+        <div class="meta-row">
+          <span class="meta-pill accent" id="dday">D-day</span>
+          <span class="meta-pill">밀라노 IN / OUT</span>
+          <span class="meta-pill">인터라켄 · 체르마트 · 코모 호수 · 돌로미티 · 베네치아</span>
+        </div>
+      </header>
+
+      <!-- ===== 01 개요 ===== -->
+      <section id="overview" class="panel active">
+        <h2 class="ty-title3">개요</h2>
+
+        <div class="grid-3">
+          <div class="ui-card stat"><div class="k">같이 보내는 1주</div><div class="v">7박</div><div class="s">7/17(토) – 7/24(토) · 밀라노, 인터라켄, 체르마트</div></div>
+          <div class="ui-card stat"><div class="k">혼자 보내는 주</div><div class="v">6박</div><div class="s">7/24(토) – 7/30(금) · 밀라노, 돌로미티, 베네치아</div></div>
+          <div class="ui-card stat"><div class="k">숙소</div><div class="v">5곳</div><div class="s">밀라노 4 · 인터라켄 3 · 체르마트 1 · 오르티세이 3 · 베네치아 2</div></div>
+        </div>
+
+        <h3>같이 보내는 1주</h3>
+        <div class="strip" id="strip-shared"></div>
+        <h3>혼자 보내는 주</h3>
+        <div class="strip" id="strip-solo"></div>
+
+        <h3>출발 전에 정할 것</h3>
+        <div class="ui-card">
+          <div class="statuslist">
+            <div class="row"><div class="label"><b>인천–밀라노 직항 운항 요일·시간 확인</b><span>토요일(7/17 출발, 7/24 귀국)에 직항이 없을 수 있습니다. 없으면 날짜를 하루 옮깁니다.</span></div><span class="ui-badge todo">확인 필요</span></div>
+            <div class="row"><div class="label"><b>항공권</b><span>둘 다 밀라노 왕복. 한 명은 7/24, 한 명은 7/30 귀국입니다.</span></div><span class="ui-badge todo">예약 전</span></div>
+            <div class="row"><div class="label"><b>숙소</b><span>체르마트, 인터라켄, 오르티세이부터 잡습니다. <a data-target="stay" href="#stay">숙소</a> 참고.</span></div><span class="ui-badge todo">예약 전</span></div>
+            <div class="row"><div class="label"><b>기차 시간·환승 확인</b><span>지금 적힌 이동 시간은 어림값입니다. <a data-target="move" href="#move">교통</a> 참고.</span></div><span class="ui-badge todo">확인 필요</span></div>
+            <div class="row"><div class="label"><b>스위스 교통 패스 고르기</b><span>스위스 구간은 4일입니다. 구간권과 패스 중 무엇이 나은지 계산합니다.</span></div><span class="ui-badge neutral">선택</span></div>
+            <div class="row"><div class="label"><b>유럽 사전 여행허가(ETIAS) 필요 여부</b><span>2027년 여름에 시행 중인지 확인합니다.</span></div><span class="ui-badge todo">확인 필요</span></div>
+          </div>
+        </div>
+
+        <h3>항공편</h3>
+        <div class="ui-msg warning"><span class="ic">!</span><div class="body"><div class="t">항공편은 아직 정하지 않았습니다</div><div class="c">인천 ↔ 밀라노 말펜사 직항을 기준으로 일정을 짰습니다. 운항 요일과 출발 시간에 따라 7/17·7/24 날짜와 7/24·7/29 숙박지가 바뀔 수 있습니다.</div></div></div>
+
+        <h3>날씨와 옷차림</h3>
+        <div class="grid-2">
+          <div class="ui-card"><div class="ty-title4">산과 호수</div><p class="ty-body2 fg-secondary">인터라켄과 오르티세이는 낮에 20℃대 초중반으로 선선합니다. 고르너그라트(3,100m)와 세체다 능선은 한여름에도 쌀쌀하니 얇은 겉옷을 챙깁니다. 오후 소나기가 잦습니다.</p></div>
+          <div class="ui-card"><div class="ty-title4">밀라노 · 베네치아</div><p class="ty-body2 fg-secondary">7월 말에는 30℃ 안팎으로 덥고 습합니다. 한낮은 실내나 그늘에서 쉬고, 해는 밤 8시 반–9시쯤 집니다.</p></div>
+        </div>
+        <p class="note">기온은 평년 기준의 어림값입니다.</p>
+      </section>
+
+      <!-- ===== 02 일정 ===== -->
+      <section id="schedule" class="panel">
+        <h2 class="ty-title3">날짜별 일정</h2>
+        <div id="day-chips" role="group" aria-label="날짜 선택">
+          <div class="chips" id="chips-a"><button type="button" class="chip" data-day="all" aria-pressed="true">전체</button></div>
+          <div class="chips sub" id="chips-b"></div>
+        </div>
+        <div class="days" id="days"></div>
+      </section>
+
+      <!-- ===== 03 숙소 ===== -->
+      <section id="stay" class="panel">
+        <h2 class="ty-title3">숙소</h2>
+        <div class="ui-table">
+          <table>
+            <thead><tr><th class="col-label">지역</th><th>날짜</th><th class="num">박</th><th>잡는 기준</th><th>상태</th></tr></thead>
+            <tbody>
+              <tr><td class="col-label">밀라노<br><a href="https://www.google.com/maps/search/?api=1&query=Milano%20Centrale" target="_blank" rel="noopener">구글 지도</a></td><td class="num left">7/17</td><td class="num">1</td><td>중앙역 근처. 다음 날 아침 기차를 탑니다.</td><td><span class="ui-badge todo">예약 전</span></td></tr>
+              <tr><td class="col-label">인터라켄<br><a href="https://www.google.com/maps/search/?api=1&query=Interlaken%20Ost" target="_blank" rel="noopener">구글 지도</a></td><td class="num left">7/18 – 7/20</td><td class="num">3</td><td>동역(Interlaken Ost) 걸어서 갈 거리. 3박 내내 한곳.</td><td><span class="ui-badge todo">예약 전</span></td></tr>
+              <tr><td class="col-label">체르마트<br><a href="https://www.google.com/maps/search/?api=1&query=Zermatt%20Bahnhof" target="_blank" rel="noopener">구글 지도</a></td><td class="num left">7/21</td><td class="num">1</td><td>역과 고르너그라트 열차 승강장 근처. 마테호른이 보이는 방이면 좋습니다.</td><td><span class="ui-badge todo">예약 전</span></td></tr>
+              <tr><td class="col-label">밀라노<br><a href="https://www.google.com/maps/search/?api=1&query=Milano%20Cadorna" target="_blank" rel="noopener">구글 지도</a></td><td class="num left">7/22 – 7/24</td><td class="num">3</td><td>공항철도가 서는 카도르나역이나 중앙역 근처. 3박 내내 한곳(마지막 밤은 혼자).</td><td><span class="ui-badge todo">예약 전</span></td></tr>
+              <tr><td class="col-label">오르티세이<br><a href="https://www.google.com/maps/search/?api=1&query=Ortisei" target="_blank" rel="noopener">구글 지도</a></td><td class="num left">7/25 – 7/27</td><td class="num">3</td><td>마을 중심. 버스 정류장과 케이블카를 걸어서 갑니다.</td><td><span class="ui-badge todo">예약 전</span></td></tr>
+              <tr><td class="col-label">베네치아<br><a href="https://www.google.com/maps/search/?api=1&query=Venezia%20Santa%20Lucia" target="_blank" rel="noopener">구글 지도</a></td><td class="num left">7/28 – 7/29</td><td class="num">2</td><td>본섬, 산타루치아역이나 수상버스 정류장 근처. 본토 메스트레역 주변은 피합니다.</td><td><span class="ui-badge todo">예약 전</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">혼자 묵는 숙소는 해가 지기 전에 식사까지 마칠 수 있도록 중심가로 잡습니다.</p>
+      </section>
+
+      <!-- ===== 04 맛집 ===== -->
+      <section id="food" class="panel">
+        <h2 class="ty-title3">맛집</h2>
+        <h3>가 볼 곳</h3>
+        <div class="ui-table">
+          <table>
+            <thead><tr><th class="col-label">언제</th><th>가게</th><th>메모</th></tr></thead>
+            <tbody>
+              <tr><td class="col-label">7/21 (수) 아침</td><td>ROHMILCH AB HOF · Mohler bakery<br><a href="https://www.google.com/maps/search/?api=1&query=Mohler%20bakery%20Interlaken" target="_blank" rel="noopener">구글 지도</a></td><td>인터라켄 목장 우유와 빵집. 체르마트로 떠나기 전에 들릅니다.</td></tr>
+              <tr><td class="col-label">7/22 (목) 오후</td><td>Ciacco<br><a href="https://www.google.com/maps/search/?api=1&query=Ciacco%20gelato%20Milano" target="_blank" rel="noopener">구글 지도</a></td><td>젤라또. 대성당 근처.</td></tr>
+              <tr><td class="col-label">7/22 (목) 저녁</td><td>San Giorgio Ristorante-Pizzeria<br><a href="https://www.google.com/maps/search/?api=1&query=San%20Giorgio%20Ristorante%20Pizzeria%20dal%201999%20Milano" target="_blank" rel="noopener">구글 지도</a></td><td>화덕피자.</td></tr>
+              <tr><td class="col-label">7/23 (금) 낮</td><td>벨라지오 젤라또<br><a href="https://www.google.com/maps/search/?api=1&query=gelateria%20Bellagio" target="_blank" rel="noopener">구글 지도</a></td><td>코모 호수 당일치기 중.</td></tr>
+              <tr><td class="col-label">7/23 (금) 저녁</td><td>Grapes<br><a href="https://www.google.com/maps/search/?api=1&query=Grapes%20Navigli%20Milano" target="_blank" rel="noopener">구글 지도</a></td><td>나빌리오 운하의 바.</td></tr>
+              <tr><td class="col-label">7/24 (토) 점심</td><td>Via Pasteria – Arco della Pace<br><a href="https://www.google.com/maps/search/?api=1&query=Via%20Pasteria%20Arco%20della%20Pace%20Milano" target="_blank" rel="noopener">구글 지도</a></td><td>파스타. 평화의 문 옆.</td></tr>
+              <tr><td class="col-label">7/24 (토) 낮</td><td>Terra Gelato · Via Vitruvio<br><a href="https://www.google.com/maps/search/?api=1&query=Terra%20Gelato%20Via%20Vitruvio%20Milano" target="_blank" rel="noopener">구글 지도</a></td><td>젤라또. 중앙역 근처.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">참고한 여행 영상에 나온 가게들입니다. 영업 여부와 휴무일은 가기 전에 확인합니다.</p>
+
+        <h3>지역별로 먹어볼 것</h3>
+        <div class="ui-table">
+          <table>
+            <thead><tr><th class="col-label">지역</th><th>음식</th><th>가게</th></tr></thead>
+            <tbody>
+              <tr><td class="col-label">스위스</td><td>치즈 퐁뒤, 라클레트, 뢰스티(감자전)</td><td><span class="ui-badge todo">미정</span></td></tr>
+              <tr><td class="col-label">밀라노</td><td>리소토 알라 밀라네제, 코톨레타(송아지 커틀릿), 아페리티보</td><td><span class="ui-badge todo">미정</span></td></tr>
+              <tr><td class="col-label">오르티세이</td><td>크뇌델(빵 경단), 슈페츨레, 사과 슈트루델</td><td><span class="ui-badge todo">미정</span></td></tr>
+              <tr><td class="col-label">베네치아</td><td>치케티(한입 안주), 오징어 먹물 파스타, 티라미수</td><td><span class="ui-badge todo">미정</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ===== 05 교통 ===== -->
+      <section id="move" class="panel">
+        <h2 class="ty-title3">교통</h2>
+        <div class="ui-msg warning"><span class="ic">!</span><div class="body"><div class="t">이동 시간은 어림값입니다</div><div class="c">기차 시간표와 환승은 예약 전에 다시 확인합니다. 혼자 다니는 주의 이동은 모두 오전에 출발해 낮에 도착하도록 잡았습니다.</div></div></div>
+
+        <h3>같이 보내는 1주 경로</h3>
+        <div class="route" id="route-shared"></div>
+        <h3>혼자 보내는 주 경로</h3>
+        <div class="route" id="route-solo"></div>
+        <p class="note">여러 곳을 잇는 지도의 선과 시간은 구글 지도가 도로 기준으로 그린 것입니다. 실제로는 기차로 다닙니다.</p>
+
+        <h3>구간별 이동</h3>
+        <div class="ui-table">
+          <table>
+            <thead><tr><th class="col-label">날짜</th><th>구간</th><th>수단</th><th class="num">걸리는 시간</th></tr></thead>
+            <tbody>
+              <tr><td class="col-label num">7/17 (토)</td><td>말펜사 공항 → 밀라노 시내</td><td>공항철도(말펜사 익스프레스)</td><td class="num">약 50분</td></tr>
+              <tr><td class="col-label num">7/18 (일)</td><td>밀라노 → 슈피츠 → 인터라켄</td><td>기차</td><td class="num">약 2시간 40분 + 20분</td></tr>
+              <tr><td class="col-label num">7/19 (월)</td><td>인터라켄 ↔ 칸더슈테크</td><td>기차(슈피츠 환승) + 곤돌라</td><td class="num">편도 약 1시간</td></tr>
+              <tr><td class="col-label num">7/20 (화)</td><td>인터라켄 ↔ 그린델발트, 이젤발트</td><td>기차 · 버스 또는 배</td><td class="num">약 35분 · 약 30분</td></tr>
+              <tr><td class="col-label num">7/21 (수)</td><td>인터라켄 → 체르마트</td><td>기차(슈피츠·피스프 환승)</td><td class="num">약 2시간 15분</td></tr>
+              <tr><td class="col-label num">7/22 (목)</td><td>체르마트 → 밀라노</td><td>기차(피스프·브리그 환승)</td><td class="num">약 4시간</td></tr>
+              <tr><td class="col-label num">7/23 (금)</td><td>밀라노 ↔ 바렌나 ↔ 벨라지오</td><td>기차 + 배</td><td class="num">약 1시간 + 15분</td></tr>
+              <tr><td class="col-label num">7/24 (토)</td><td>밀라노 ↔ 말펜사 공항</td><td>공항철도</td><td class="num">약 50분</td></tr>
+              <tr><td class="col-label num">7/25 (일)</td><td>밀라노 → 볼차노 → 오르티세이</td><td>기차(베로나 환승) + 버스</td><td class="num">약 3시간 + 1시간</td></tr>
+              <tr><td class="col-label num">7/28 (수)</td><td>오르티세이 → 볼차노 → 베네치아</td><td>버스 + 기차(베로나 환승)</td><td class="num">약 4시간</td></tr>
+              <tr><td class="col-label num">7/30 (금)</td><td>베네치아 → 밀라노 → 말펜사 공항</td><td>기차 + 공항철도</td><td class="num">약 2시간 30분 + 1시간</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ===== 06 예산·준비 ===== -->
+      <section id="prep" class="panel">
+        <h2 class="ty-title3">예산·준비</h2>
+
+        <h3>예산</h3>
+        <div class="ui-card"><p class="empty">아직 잡지 않았습니다. 항공권과 숙소를 정한 뒤 구간별 교통비와 함께 정리합니다.</p></div>
+
+        <h3>준비물</h3>
+        <div class="grid-2">
+          <div class="ui-card">
+            <div class="ty-title4">꼭 챙길 것</div>
+            <ul class="checklist" data-key="summer2027-must">
+              <li><label><input type="checkbox"><span>여권<small>유효기간 확인</small></span></label></li>
+              <li><label><input type="checkbox"><span>유로와 스위스프랑, 해외 결제 카드<small>스위스는 유로가 아닌 프랑을 씁니다</small></span></label></li>
+              <li><label><input type="checkbox"><span>휴대폰 로밍 또는 eSIM<small>스위스가 포함되는 상품인지 확인</small></span></label></li>
+              <li><label><input type="checkbox"><span>여행자 보험</span></label></li>
+              <li><label><input type="checkbox"><span>멀티 어댑터와 충전기<small>스위스와 이탈리아는 콘센트 모양이 다릅니다</small></span></label></li>
+              <li><label><input type="checkbox"><span>기차표·숙소 예약 내역 저장</span></label></li>
+            </ul>
+          </div>
+          <div class="ui-card">
+            <div class="ty-title4">산·호수·더위 대비</div>
+            <ul class="checklist" data-key="summer2027-outdoor">
+              <li><label><input type="checkbox"><span>얇은 방수 재킷<small>오후 소나기, 전망대 바람</small></span></label></li>
+              <li><label><input type="checkbox"><span>겹쳐 입을 긴팔<small>고르너그라트·세체다는 쌀쌀합니다</small></span></label></li>
+              <li><label><input type="checkbox"><span>걷기 편한 신발 또는 트레킹화</span></label></li>
+              <li><label><input type="checkbox"><span>선글라스, 선크림, 모자</span></label></li>
+              <li><label><input type="checkbox"><span>수영복과 얇은 수건<small>호수 수영</small></span></label></li>
+              <li><label><input type="checkbox"><span>앞으로 메는 작은 가방<small>기차역과 베네치아 소매치기 대비</small></span></label></li>
+            </ul>
+          </div>
+        </div>
+        <p class="note">체크 표시는 이 브라우저에만 저장됩니다.</p>
+
+        <h3>사진 출처</h3>
+        <div class="ui-table">
+          <table>
+            <thead><tr><th class="col-label">사진</th><th>찍은 사람</th><th>라이선스 · 원본</th></tr></thead>
+            <tbody><tr><td class="col-label">슈피츠성</td><td>Spiez Marketing AG</td><td><a href="https://commons.wikimedia.org/wiki/File:Schloss_Spiez.jpg" target="_blank" rel="noopener">퍼블릭 도메인</a></td></tr><tr><td class="col-label">외시넨 호수</td><td>Günter Seggebäing</td><td><a href="https://commons.wikimedia.org/wiki/File:20190725_Oeschinensee-Panorama%2C_Kandersteg_%2806540-42_stitch%29.jpg" target="_blank" rel="noopener">CC BY-SA 3.0</a></td></tr><tr><td class="col-label">바흐알프제</td><td>Ryan Gsell</td><td><a href="https://commons.wikimedia.org/wiki/File:Bachalpsee_reflection.jpg" target="_blank" rel="noopener">CC BY 2.0</a></td></tr><tr><td class="col-label">이젤발트</td><td>Andrew Bossi</td><td><a href="https://commons.wikimedia.org/wiki/File:5902_-_Iseltwald.JPG" target="_blank" rel="noopener">CC BY-SA 2.5</a></td></tr><tr><td class="col-label">고르너그라트</td><td>Johnw</td><td><a href="https://commons.wikimedia.org/wiki/File:Gornergrat.jpg" target="_blank" rel="noopener">퍼블릭 도메인</a></td></tr><tr><td class="col-label">리펠제 호수</td><td>Jeffrey Pang</td><td><a href="https://commons.wikimedia.org/wiki/File:Riffelsee_1.jpg" target="_blank" rel="noopener">CC BY 2.0</a></td></tr><tr><td class="col-label">체르마트</td><td>Chensiyuan</td><td><a href="https://commons.wikimedia.org/wiki/File:1_zermatt_evening_2022.jpg" target="_blank" rel="noopener">CC BY-SA 4.0</a></td></tr><tr><td class="col-label">밀라노 대성당</td><td>Jiuguang Wang</td><td><a href="https://commons.wikimedia.org/wiki/File:Milan_Cathedral_from_Piazza_del_Duomo.jpg" target="_blank" rel="noopener">CC BY-SA 3.0</a></td></tr><tr><td class="col-label">갈레리아</td><td>Marco Pagani</td><td><a href="https://commons.wikimedia.org/wiki/File:Galleria_Milano_%28179532365%29.jpeg" target="_blank" rel="noopener">CC BY 3.0</a></td></tr><tr><td class="col-label">코모 호수</td><td>Luca Casartelli</td><td><a href="https://commons.wikimedia.org/wiki/File:Sentiero_del_Viandante_DSC_6340_%2814020554463%29.jpg" target="_blank" rel="noopener">CC BY-SA 2.0</a></td></tr><tr><td class="col-label">발 가르데나</td><td>Dmitry A. Mottl</td><td><a href="https://commons.wikimedia.org/wiki/File:Val_Gardena.jpg" target="_blank" rel="noopener">CC BY-SA 3.0</a></td></tr><tr><td class="col-label">알페 디 시우시</td><td>Wolfgang Moroder</td><td><a href="https://commons.wikimedia.org/wiki/File:Saslonch_udu_da_Mont_de_Seuc.jpg" target="_blank" rel="noopener">CC BY-SA 3.0</a></td></tr><tr><td class="col-label">베네치아</td><td>kallerna</td><td><a href="https://commons.wikimedia.org/wiki/File:Venezia_aerial_view.jpg" target="_blank" rel="noopener">CC BY-SA 4.0</a></td></tr><tr><td class="col-label">부라노 섬</td><td>kallerna</td><td><a href="https://commons.wikimedia.org/wiki/File:Burano_Venice_17.jpg" target="_blank" rel="noopener">CC BY-SA 4.0</a></td></tr></tbody>
+          </table>
+        </div>
+        <p class="note">모두 Wikimedia Commons에서 가져와 크기만 줄였습니다.</p>
+      </section>
+    </div>
+  </main>
+</div>
+
+<script>
+(function () {
+  var enc = encodeURIComponent;
+  function esc(x) { return String(x).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function gplace(q) { return 'https://www.google.com/maps/search/?api=1&query=' + enc(q); }
+  /* 지도에 넣는 주소: 한 곳이면 장소, 여러 곳이면 경로 */
+  function embed(pts, transit) {
+    if (pts.length === 1) return 'https://www.google.com/maps?q=' + enc(pts[0]) + '&hl=ko&output=embed';
+    return 'https://www.google.com/maps?saddr=' + enc(pts[0]) + '&daddr=' + pts.slice(1).map(enc).join('+to:') + (transit ? '&dirflg=r' : '') + '&hl=ko&output=embed';
+  }
+  function gdir(pts, transit) {
+    if (pts.length === 1) return gplace(pts[0]);
+    var u = 'https://www.google.com/maps/dir/?api=1&origin=' + enc(pts[0]) + '&destination=' + enc(pts[pts.length - 1]);
+    var mid = pts.slice(1, -1);
+    if (mid.length) u += '&waypoints=' + mid.map(enc).join('%7C');
+    if (transit && !mid.length) u += '&travelmode=transit';
+    return u;
+  }
+
+  /* 화면에 보이거나 곧 보일 지도만 불러옵니다 */
+  var pending = [];
+  function loadVisible() {
+    pending = pending.filter(function (r) {
+      if (r.done()) return false;
+      if (!r.box.offsetParent) return true;
+      var b = r.box.getBoundingClientRect();
+      if (b.top < window.innerHeight + 400 && b.bottom > -400) { r.load(); return false; }
+      return true;
+    });
+  }
+  window.addEventListener('scroll', loadVisible, { passive: true });
+  window.addEventListener('resize', loadVisible);
+
+  /* 동선 지도: 왼쪽 구글 지도 + 오른쪽 번호 목록 */
+  function buildRoute(box, cfg) {
+    var many = cfg.route.length > 1;
+    box.innerHTML = '<div class="route-map"><iframe title="' + esc(cfg.label) + ' 지도" referrerpolicy="no-referrer" allowfullscreen></iframe></div>' +
+      '<ol class="route-list">' + cfg.stops.map(function (p, i) {
+        return '<li data-i="' + i + '"><button type="button" aria-label="' + (i + 1) + '번 지도에서 보기">' + (i + 1) + '</button><div><div class="nm">' + esc(p.n) + (p.t ? '<span class="tm">' + esc(p.t) + '</span>' : '') + '</div>' + (p.d ? '<div class="ds">' + esc(p.d) + '</div>' : '') + '<a href="' + gplace(p.q) + '" target="_blank" rel="noopener">구글 지도</a></div></li>';
+      }).join('') + '</ol>' +
+      '<div class="route-foot">번호를 누르면 지도에서 위치가 보입니다 <button type="button" class="back">' + (many ? '전체 경로 다시 보기' : '처음 지도로') + '</button> <a href="' + gdir(cfg.route, cfg.transit) + '" target="_blank" rel="noopener">' + (many ? '구글 지도로 전체 길 보기' : '구글 지도에서 열기') + '</a></div>';
+    var frame = box.querySelector('iframe'), list = box.querySelector('.route-list');
+    /* 지도는 화면에 보일 때 처음 불러옵니다 */
+    var first = embed(cfg.route, cfg.transit), loaded = false;
+    function load() { if (!loaded) { loaded = true; frame.src = first; } }
+    pending.push({ box: box, load: load, done: function () { return loaded; } });
+    list.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      var i = +b.parentNode.dataset.i;
+      Array.prototype.forEach.call(list.children, function (li, k) { li.classList.toggle('on', k === i); });
+      loaded = true; frame.src = embed([cfg.stops[i].q]);
+    });
+    box.querySelector('.back').addEventListener('click', function () {
+      Array.prototype.forEach.call(list.children, function (li) { li.classList.remove('on'); });
+      loaded = true; frame.src = first;
+    });
+  }
+
+  var MXP = 'Milano Malpensa Airport', MIC = 'Milano Centrale', IO = 'Interlaken Ost';
+  var DAYS = [
+    { id: '0717', w: '토', g: 'a', p: '밀라노 도착', x: '말펜사 공항 · 숙소 체크인', badge: ['info', '도착'],
+      tl: [['낮', '인천 출발', '직항 운항 요일과 시간은 확인이 필요합니다.'], ['도착 후', '말펜사 공항 → 밀라노 시내', '공항철도(말펜사 익스프레스)로 약 50분'], ['저녁', '숙소 체크인 · 휴식']],
+      route: [MXP, MIC], transit: true,
+      stops: [{ n: '말펜사 공항', t: '도착', d: '터미널 1에서 공항철도를 탑니다', q: MXP }, { n: '밀라노 중앙역', t: '저녁', d: '첫날 숙소는 역 근처', q: MIC }] },
+    { id: '0718', w: '일', g: 'a', p: '슈피츠 · 인터라켄', x: '밀라노에서 기차로 스위스 입국', badge: ['info', '이동'], title: '밀라노 → 슈피츠 → 인터라켄', sub: '인터라켄 가는 길에 슈피츠에서 내려 성과 호숫가를 봅니다.',
+      shots: [['spiez.jpg', '슈피츠성']],
+      route: [MIC, 'Spiez, Switzerland', IO],
+      stops: [{ n: '밀라노 중앙역 출발', t: '오전', d: '슈피츠까지 기차로 약 2시간 40분', q: MIC }, { n: '슈피츠성', t: '낮', d: '툰 호숫가의 성. 역에서 걸어 내려갑니다', q: 'Schloss Spiez' }, { n: '인터라켄 동역', t: '오후', d: '슈피츠에서 약 20분. 숙소 체크인', q: IO }] },
+    { id: '0719', w: '월', g: 'a', p: '외시넨 호수', x: '칸더슈테크에서 곤돌라', badge: ['info', '호수'], title: '외시넨 호수', sub: '맑은 날에 가야 좋은 곳입니다. 날씨에 따라 7/20과 순서를 바꿉니다.',
+      shots: [['oeschinen.jpg', '외시넨 호수']],
+      route: [IO, 'Kandersteg'], transit: true,
+      stops: [{ n: '칸더슈테크역', t: '오전', d: '인터라켄에서 약 1시간(슈피츠 환승)', q: 'Kandersteg Bahnhof' }, { n: '외시넨 곤돌라', t: '오전', d: '역에서 걸어서 승강장까지', q: 'Gondelbahn Kandersteg Oeschinensee' }, { n: '외시넨 호수', t: '낮', d: '곤돌라에서 내려 호수까지 걷습니다. 호숫가 산책, 보트', q: 'Oeschinensee' }, { n: '인터라켄 시내', t: '저녁', d: '기념품 가게, 저녁 식사', q: 'Höheweg Interlaken' }] },
+    { id: '0720', w: '화', g: 'a', p: '그린델발트 · 이젤발트', x: '피르스트 하이킹 · 브리엔츠 호수', badge: ['info', '산·호수'], title: '그린델발트 피르스트 · 이젤발트',
+      shots: [['bachalpsee.jpg', '바흐알프제'], ['iseltwald.jpg', '이젤발트']],
+      route: [IO, 'Grindelwald', 'Iseltwald', IO],
+      stops: [{ n: '그린델발트', t: '오전', d: '인터라켄에서 기차로 약 35분', q: 'Grindelwald Bahnhof' }, { n: '피르스트', t: '오전', d: '곤돌라로 올라갑니다. 클리프 워크, 액티비티', q: 'Grindelwald First' }, { n: '바흐알프제', t: '낮', d: '피르스트에서 걸어서 편도 약 1시간', q: 'Bachalpsee' }, { n: '이젤발트', t: '오후', d: '브리엔츠 호숫가 마을. 드라마 촬영지 선착장', q: 'Iseltwald' }] },
+    { id: '0721', w: '수', g: 'a', p: '체르마트', x: '고르너그라트 · 리펠제 호수', badge: ['info', '산'], title: '체르마트 · 고르너그라트', sub: '체르마트는 1박입니다. 흐리면 다음 날 아침이 마테호른을 볼 두 번째 기회입니다.',
+      shots: [['gornergrat.jpg', '고르너그라트'], ['riffelsee.jpg', '리펠제 호수'], ['zermatt.jpg', '체르마트']],
+      route: [IO, 'Visp', 'Zermatt'],
+      stops: [{ n: '인터라켄 출발', t: '아침', d: '목장 우유와 빵집에 들른 뒤 기차. 체르마트까지 약 2시간 15분', q: IO }, { n: '체르마트역', t: '오전', d: '숙소에 짐을 맡깁니다', q: 'Zermatt Bahnhof' }, { n: '고르너그라트', t: '낮', d: '산악열차로 약 35분. 마테호른과 빙하 전망', q: 'Gornergrat' }, { n: '리펠제 호수', t: '오후', d: '로텐보덴역에서 내려 걷습니다. 호수에 비친 마테호른', q: 'Riffelsee' }] },
+    { id: '0722', w: '목', g: 'a', p: '밀라노', x: '체르마트에서 복귀 · 대성당', badge: ['info', '이동'], title: '체르마트 → 밀라노', 
+      shots: [['duomo.jpg', '밀라노 대성당'], ['galleria.jpg', '갈레리아']],
+      route: ['Zermatt', 'Brig', MIC],
+      stops: [{ n: '체르마트 출발', t: '오전', d: '아침에 마테호른을 한 번 더 보고 출발. 밀라노까지 약 4시간', q: 'Zermatt Bahnhof' }, { n: '밀라노 대성당', t: '오후', d: '내부와 옥상 테라스', q: 'Duomo di Milano' }, { n: '갈레리아', t: '오후', d: '대성당 바로 옆 아케이드', q: 'Galleria Vittorio Emanuele II' }, { n: 'Ciacco (젤라또)', t: '오후', d: '대성당 근처', q: 'Ciacco gelato Milano' }, { n: 'San Giorgio (화덕피자)', t: '저녁', d: '', q: 'San Giorgio Ristorante Pizzeria dal 1999 Milano' }] },
+    { id: '0723', w: '금', g: 'a', p: '코모 호수', x: '바렌나 · 벨라지오 · 저녁 나빌리오', badge: ['info', '호수'], title: '코모 호수 당일치기 · 나빌리오',
+      shots: [['como.jpg', '코모 호수']],
+      route: [MIC, 'Varenna, Italy', 'Bellagio, Italy'],
+      stops: [{ n: '바렌나', t: '오전', d: '밀라노 중앙역에서 기차로 약 1시간. 호숫가 산책길', q: 'Varenna' }, { n: '벨라지오', t: '낮', d: '바렌나에서 배로 약 15분. 골목과 젤라또', q: 'Bellagio' }, { n: '나빌리오 운하', t: '저녁', d: '밀라노로 돌아와 운하 옆 바(Grapes)', q: 'Naviglio Grande Milano' }] },
+    { id: '0724', w: '토', g: 'a', p: '밀라노 · 배웅', x: '평화의 문 · 말펜사 공항', badge: ['info', '배웅'], title: '밀라노 오전 · 말펜사 배웅', sub: '배웅이 낮이면 그날 바로 오르티세이로 가서 돌로미티를 하루 늘릴 수 있습니다.',
+      route: ['Arco della Pace, Milano', 'Milano Cadorna', MXP],
+      stops: [{ n: '평화의 문', t: '오전', d: '셈피오네 공원 산책', q: 'Arco della Pace Milano' }, { n: 'Via Pasteria (파스타)', t: '점심', d: '평화의 문 옆', q: 'Via Pasteria Arco della Pace Milano' }, { n: 'Terra Gelato', t: '낮', d: '중앙역 근처 젤라또', q: 'Terra Gelato Via Vitruvio Milano' }, { n: '말펜사 공항', t: '출국편에 맞춰', d: '배웅 뒤 공항철도로 같은 숙소에 돌아옵니다', q: MXP }] },
+    { id: '0725', w: '일', g: 'b', p: '오르티세이', x: '밀라노에서 돌로미티로', badge: ['neutral', '혼자 · 이동'], title: '밀라노 → 오르티세이',
+      shots: [['valgardena.jpg', '발 가르데나']],
+      route: [MIC, 'Bolzano', 'Ortisei'],
+      stops: [{ n: '밀라노 중앙역 출발', t: '오전', d: '볼차노까지 기차로 약 3시간(베로나 환승)', q: MIC }, { n: '볼차노', t: '낮', d: '역 앞에서 오르티세이행 버스. 약 1시간', q: 'Bolzano Bozen stazione' }, { n: '오르티세이', t: '오후', d: '숙소 체크인, 보행자 거리 산책', q: 'Ortisei' }] },
+    { id: '0726', w: '월', g: 'b', p: '세체다', x: '돌로미티 능선', badge: ['neutral', '혼자 · 산'], title: '돌로미티: 세체다', sub: '오후에는 소나기와 번개가 잦습니다. 오전에 올라가고 케이블카 막차 시간을 확인합니다.',
+      route: ['Seceda'],
+      stops: [{ n: '세체다 케이블카', t: '오전', d: '오르티세이 마을에서 탑니다', q: 'Funivie Seceda Ortisei' }, { n: '세체다', t: '오전~낮', d: '톱니 모양 능선 전망. 능선 하이킹', q: 'Seceda' }] },
+    { id: '0727', w: '화', g: 'b', p: '알페 디 시우시', x: '고원 산책', badge: ['neutral', '혼자 · 산'], title: '돌로미티: 알페 디 시우시',
+      shots: [['alpedisiusi.jpg', '알페 디 시우시']],
+      route: ['Alpe di Siusi'],
+      stops: [{ n: '알페 디 시우시 곤돌라', t: '오전', d: '오르티세이 마을에서 탑니다', q: 'Cabinovia Ortisei Alpe di Siusi' }, { n: '알페 디 시우시', t: '오전~낮', d: '유럽에서 가장 넓은 고원 목초지. 산책, 산장에서 점심', q: 'Alpe di Siusi' }] },
+    { id: '0728', w: '수', g: 'b', p: '베네치아', x: '오르티세이에서 이동 · 오후 산책', badge: ['neutral', '혼자 · 이동'], title: '오르티세이 → 베네치아',
+      shots: [['venice.jpg', '베네치아']],
+      route: ['Ortisei', 'Bolzano', 'Venezia Santa Lucia'],
+      stops: [{ n: '오르티세이 출발', t: '오전', d: '버스로 볼차노, 기차로 베네치아. 모두 약 4시간', q: 'Ortisei' }, { n: '베네치아 산타루치아역', t: '낮', d: '본섬 숙소 체크인', q: 'Venezia Santa Lucia' }, { n: '리알토 다리', t: '오후', d: '가벼운 산책', q: 'Ponte di Rialto' }] },
+    { id: '0729', w: '목', g: 'b', p: '베네치아', x: '산마르코 · 부라노 섬', badge: ['neutral', '혼자'], title: '베네치아 종일', sub: '한낮은 실내나 섬에서 더위를 피합니다.',
+      shots: [['burano.jpg', '부라노 섬']],
+      route: ['Venezia'],
+      stops: [{ n: '산마르코 광장', t: '오전', d: '대성당, 종탑. 붐비기 전에', q: 'Piazza San Marco' }, { n: '부라노 섬', t: '낮', d: '수상버스로 약 45분. 색색의 집', q: 'Burano' }, { n: '리알토 다리', t: '오후', d: '시장과 운하', q: 'Ponte di Rialto' }] },
+    { id: '0730', w: '금', g: 'b', p: '귀국', x: '베네치아 → 밀라노 → 말펜사 공항', badge: ['info', '귀국'], title: '베네치아 → 말펜사 출국', sub: '직항이 저녁 출발일 때만 가능합니다. 낮 출발이면 7/29에 밀라노로 와서 잡니다.',
+      route: ['Venezia Santa Lucia', MIC, MXP],
+      stops: [{ n: '베네치아 산타루치아역 출발', t: '오전', d: '밀라노 중앙역까지 약 2시간 30분', q: 'Venezia Santa Lucia' }, { n: '밀라노 중앙역', t: '낮', d: '공항철도로 갈아탑니다. 약 1시간', q: MIC }, { n: '말펜사 공항', t: '오후', d: '저녁 출국, 7/31(토) 한국 도착', q: MXP }] }
+  ];
+
+  /* 개요의 날짜 띠, 일정의 날짜 칩과 카드 */
+  var stripA = document.getElementById('strip-shared'), stripB = document.getElementById('strip-solo');
+  var chipsA = document.getElementById('chips-a'), chipsB = document.getElementById('chips-b');
+  var daysBox = document.getElementById('days');
+  chipsB.innerHTML = '<span class="lbl">혼자</span>';
+  DAYS.forEach(function (d) {
+    var md = (+d.id.slice(0, 2)) + '/' + (+d.id.slice(2));
+    (d.g === 'a' ? stripA : stripB).insertAdjacentHTML('beforeend', '<a data-target="schedule" data-day="' + d.id + '" href="#d' + d.id + '"><div class="d">' + md + ' ' + d.w + '</div><div class="p">' + esc(d.p) + '</div><div class="x">' + esc(d.x) + '</div></a>');
+    (d.g === 'a' ? chipsA : chipsB).insertAdjacentHTML('beforeend', '<button type="button" class="chip" data-day="' + d.id + '" aria-pressed="false">' + md + ' ' + d.w + '</button>');
+    var h = '<div class="day-h"><span class="date">' + md + ' (' + d.w + ')</span><span class="ui-badge ' + d.badge[0] + '">' + esc(d.badge[1]) + '</span></div>';
+    if (d.title) h += '<div class="ty-title4">' + esc(d.title) + '</div>';
+    if (d.sub) h += '<p class="ty-body3 fg-secondary">' + esc(d.sub) + '</p>';
+    if (d.shots) h += '<div class="shots">' + d.shots.map(function (s) { return '<figure><img src="img/' + s[0] + '" alt="' + esc(s[1]) + '"><figcaption>' + esc(s[1]) + '</figcaption></figure>'; }).join('') + '</div>';
+    h += '<div class="route"></div>';
+    if (d.tl) h += '<div class="tl">' + d.tl.map(function (r) { return '<div class="row"><div class="time">' + esc(r[0]) + '</div><div class="what">' + esc(r[1]) + (r[2] ? '<span>' + esc(r[2]) + '</span>' : '') + '</div></div>'; }).join('') + '</div>';
+    var card = document.createElement('div');
+    card.className = 'ui-card day'; card.dataset.day = d.id; card.innerHTML = h;
+    daysBox.appendChild(card);
+    buildRoute(card.querySelector('.route'), { label: md + ' 동선', route: d.route, transit: d.transit, stops: d.stops });
+  });
+
+  /* 교통: 전체 경로 */
+  buildRoute(document.getElementById('route-shared'), { label: '같이 보내는 1주 경로', route: [MIC, 'Spiez, Switzerland', IO, 'Zermatt', MIC, 'Varenna, Italy'],
+    stops: [{ n: '밀라노', t: '7/17, 7/22–24', d: '도착과 출발. 대성당, 나빌리오', q: 'Milano' }, { n: '슈피츠', t: '7/18', d: '인터라켄 가는 길에 들릅니다', q: 'Spiez, Switzerland' }, { n: '인터라켄', t: '7/18–20', d: '3박. 외시넨 호수, 그린델발트, 이젤발트를 당일로', q: 'Interlaken' }, { n: '체르마트', t: '7/21', d: '1박. 고르너그라트, 리펠제 호수', q: 'Zermatt' }, { n: '코모 호수', t: '7/23', d: '밀라노에서 당일치기. 바렌나, 벨라지오', q: 'Varenna' }] });
+  buildRoute(document.getElementById('route-solo'), { label: '혼자 보내는 주 경로', route: [MIC, 'Bolzano', 'Ortisei', 'Venezia Santa Lucia', MXP],
+    stops: [{ n: '밀라노', t: '7/24', d: '배웅 뒤 1박', q: 'Milano' }, { n: '볼차노', t: '7/25, 7/28', d: '기차와 버스를 갈아타는 곳', q: 'Bolzano' }, { n: '오르티세이', t: '7/25–27', d: '3박. 세체다, 알페 디 시우시', q: 'Ortisei' }, { n: '베네치아', t: '7/28–29', d: '2박', q: 'Venezia' }, { n: '말펜사 공항', t: '7/30', d: '출국', q: MXP }] });
+
+  /* 목차·날짜 칩 */
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-target]'));
+  var tocLinks = Array.prototype.slice.call(document.querySelectorAll('.toc a'));
+  var panels = Array.prototype.slice.call(document.querySelectorAll('.panel'));
+  function setActive(id, push) {
+    if (!panels.some(function (p) { return p.id === id; })) return;
+    tocLinks.forEach(function (a) { a.classList.toggle('active', a.dataset.target === id); });
+    panels.forEach(function (p) { p.classList.toggle('active', p.id === id); });
+    window.scrollTo(0, 0);
+    loadVisible();
+    if (push && location.hash !== '#' + id) history.pushState(null, '', '#' + id);
+  }
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#day-chips .chip'));
+  var days = Array.prototype.slice.call(document.querySelectorAll('.days .day'));
+  function setDay(day) {
+    if (day !== 'all' && !days.some(function (c) { return c.dataset.day === day; })) day = 'all';
+    chips.forEach(function (c) { c.setAttribute('aria-pressed', String(c.dataset.day === day)); });
+    days.forEach(function (c) { c.hidden = !(day === 'all' || c.dataset.day === day); });
+    loadVisible();
+  }
+  chips.forEach(function (c) {
+    c.addEventListener('click', function () {
+      setDay(c.dataset.day);
+      var h = c.dataset.day === 'all' ? '#schedule' : '#d' + c.dataset.day;
+      if (location.hash !== h) history.replaceState(null, '', h);
+    });
+  });
+  links.forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      setActive(a.dataset.target, false);
+      if (a.dataset.target === 'schedule') setDay(a.dataset.day || 'all');
+      var h = a.dataset.day ? '#d' + a.dataset.day : '#' + a.dataset.target;
+      if (location.hash !== h) history.pushState(null, '', h);
+    });
+  });
+  function fromHash() {
+    var h = location.hash.replace('#', '');
+    var m = /^d(\d{4})$/.exec(h);
+    if (m) { setActive('schedule', false); setDay(m[1]); return; }
+    setActive(h || 'overview', false);
+    if (h === 'schedule') setDay('all');
+  }
+  window.addEventListener('hashchange', fromHash);
+  window.addEventListener('popstate', fromHash);
+  if (location.hash) {
+    fromHash();
+    window.addEventListener('load', function () { setTimeout(function () { window.scrollTo(0, 0); }, 0); });
+  }
+
+  loadVisible();
+
+  /* D-day */
+  var el = document.getElementById('dday');
+  var now = new Date();
+  var today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+  var start = Date.UTC(2027, 6, 17), end = Date.UTC(2027, 6, 31);
+  var dd = Math.round((start - today) / 86400000);
+  el.textContent = dd > 0 ? '출발까지 D-' + dd : (today <= end ? '여행 ' + (1 - dd) + '일째' : '다녀옴');
+
+  /* 체크리스트 저장 */
+  document.querySelectorAll('.checklist[data-key]').forEach(function (list) {
+    var key = list.dataset.key, boxes = Array.prototype.slice.call(list.querySelectorAll('input'));
+    try { JSON.parse(localStorage.getItem(key) || '[]').forEach(function (v, i) { if (boxes[i]) boxes[i].checked = v; }); } catch (e) {}
+    boxes.forEach(function (b) {
+      b.addEventListener('change', function () {
+        try { localStorage.setItem(key, JSON.stringify(boxes.map(function (x) { return x.checked; }))); } catch (e) {}
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
